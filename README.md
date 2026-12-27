@@ -1,4 +1,5 @@
-🛰️ LEO SatCom MQTT Simulator
+🛰️LEO SatCom MQTT Simulator
+
 A simulation project exploring how MQTT messages behave over a Low Earth Orbit (LEO) satellite communication link. It models link conditions such as latency and intermittent connectivity between IoT devices and a ground station.
 
 🚀 Live Simulation
