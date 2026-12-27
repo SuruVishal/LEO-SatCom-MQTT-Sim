@@ -48,14 +48,26 @@ Update the diagram to match how your implementation handles the broker and simul
 5. Results can be compared across different link scenarios.
 ▶️ How to Run
 Add the actual setup and run commands for your project here:
-# Example only — replace with your project's commands
-pip install -r requirements.txt
+
+# Create and enter the project folder
+mkdir LEO-SatCom-MQTT-Sim
+cd LEO-SatCom-MQTT-Sim
+# Create and activate a Python virtual environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+# Install the MQTT library
+python -m pip install paho-mqtt
+# Save the installed dependencies
+python -m pip freeze > requirements.txt
+**#Install the Mosquitto MQTT broker separately, then open a second VS Code terminal and start it:**
+mosquitto -v
+Once you’ve created main.py, run the simulator from the project folder:
 python main.py
 📊 Example Output
-Replace this sample with output from an actual run:
-[DEVICE] Message published
-[LEO LINK] Simulated delay applied
-[GROUND STATION] Message received
+[GROUND STATION] Subscribed to topic: leo/device/data
+[DEVICE] Published: {"device_id":"sensor-01","temperature":25.4}
+[LEO LINK] Applying simulated delay: 500 ms
+[GROUND STATION] Received message: {"device_id":"sensor-01","temperature":25.4}
 
 🧠 Concepts Demonstrated
 - MQTT publish and subscribe
